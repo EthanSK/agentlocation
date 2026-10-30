@@ -475,3 +475,8 @@ New tests lock in the validator behaviour so a regression becomes a CI failure r
 ## 2026-10-17 — Build artifact indexing
 
 Keep generated Electron packages out of Spotlight by writing them to out.noindex; application source, resources and installed apps stay in their existing locations.
+
+
+## Source licensing policy
+
+First-party source now uses Ethan Source-Available No-Sale Terms 1.0: people can use and modify it for themselves, including internal business use, but selling the covered software requires a separate commercial license. Existing permissions and third-party rights remain in force. See LICENSING.md. No application behavior was changed.
