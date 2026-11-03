@@ -1,5 +1,4 @@
 {
-  "license": "SEE LICENSE IN ../../LICENSE",
   "name": "@agentlication/electron",
   "version": "0.1.0",
   "private": true,
@@ -38,14 +37,6 @@
       {
         "from": "../renderer/dist",
         "to": "renderer"
-      },
-      {
-        "from": "../../LICENSE",
-        "to": "LICENSE"
-      },
-      {
-        "from": "../../LICENSING.md",
-        "to": "LICENSING.md"
       }
     ]
   }
