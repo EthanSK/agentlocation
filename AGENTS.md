@@ -1,10 +1,12 @@
 # Agentlication — Agent Instructions
 
 ## On Every Message
-- Commit and push changes after making modifications
+- Commit and push the task's completed changes after making modifications. Preserve unrelated work.
 - Update IDEAS.md with any new ideas discussed
 - Append conversation summary to CHAT-HISTORY.md (strip sensitive info: passwords, API keys, tokens, personal addresses)
 - Always push after committing
+- Use a subagent for non-trivial coding tasks. Give it the relevant project rules and use the local verification pattern below for UI work.
+- When reporting file updates through the established Telegram handoff, name the project idea or history files that actually changed and summarize their additions.
 - After every UI change, send a screenshot of just the app window (not full screen) to Ethan via Telegram
 - NEVER use Playwright browser view for screenshots — always use native macOS screencapture on the actual Electron window
 - The app should always be tested and screenshotted as a real Electron app, not via localhost in a browser
